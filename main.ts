@@ -1,4 +1,4 @@
-// Status-post theatre: the fix was small, the introductions were not.
+// Status-post theatre: the fix was one line, the introductions were 9,412.
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const opener = "Great news: the one-line fix is finished.";
