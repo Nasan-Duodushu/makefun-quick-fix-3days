@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const opener = "Great news: the one-line fix is finished.";
-const closer = "The other 9,412 lines are just it introducing itself to the codebase, one file at a time.";
+const closer = "The other 9,412 lines are just it introducing itself around the codebase, one file at a time.";
 const status = `${opener} ${closer}`;
 
 if (status.length > 280) throw new Error(`status is ${status.length} chars, cap is 280`);
